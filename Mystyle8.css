@@ -1,0 +1,47 @@
+.Preview{
+    border: 1px solid;
+}
+.menu-container {
+    position: relative;
+    background-color: #f0f0f0;
+    width: 50px;
+    padding: 10px;
+}
+
+.trigger {
+    width: 50px;
+    height: 50px;
+    background: violet;
+    cursor: pointer;
+}
+
+.menu {
+    position: absolute;
+    visibility: hidden;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 200px;
+    top: 0;
+    left: 100%
+
+}
+
+.menu-container:hover .menu,
+.menu-container:focus .menu,
+.menu-container:focus-within .menu {
+    display: block;
+    visibility: visible;
+}
+
+
+.menu a {
+    display: block;
+    padding: 5px 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.menu a:hover {
+    background: #eee;
+}

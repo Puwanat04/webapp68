@@ -1,0 +1,15 @@
+.Preview{
+    border: 1px solid gold;
+
+}
+p{
+    width: 100px;
+    display: inline-block;
+
+}
+input{
+    width: 300px;
+}
+input:focus{
+    background-color: rgb(177, 122, 228);
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Fullscreen</title>
+        <link rel="stylesheet" href="Mystyle7.css">
+    </head>
+    <body>
+        <div class="Preview">
+            <h1>Preview</h1>
+            <p>Click the box below to enter fullscreen mode.</p>
+            <br>
+            <button><div id="box">Click Me</div></button>
+
+            <script>
+    const box = document.getElementById("box");
+    box.addEventListener("click", () => {
+      if (box.requestFullscreen) {
+        box.requestFullscreen();
+      }
+    });
+  </script>
+        </div>
+    </body>
+</html>

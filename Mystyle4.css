@@ -1,0 +1,18 @@
+.Preview{
+    border: 1px solid;
+}
+a{
+    padding: 10px 12px;
+    margin-right: 15px;
+    text-decoration: none;
+    color: darkblue;
+    transition: 0.3s;
+}
+a:hover{
+    background-color: crimson;
+    transition: 0.3s;
+}
+a:focus{
+    background-color: pink;
+    transition: 0.3s;
+}

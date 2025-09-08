@@ -1,0 +1,18 @@
+.Preview{
+    border: 1px solid;
+}
+.Fade{
+    gap: 2rem;
+    padding: 2rem;
+    display: flex;
+    cursor: pointer;
+}
+.Fade p{
+    transition: opacity 0.3s ease;
+}
+.Fade:hover p{
+    opacity: 0.5;
+}
+.Fade p:hover{
+    opacity: 1;
+}

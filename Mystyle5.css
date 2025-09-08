@@ -1,0 +1,12 @@
+.Preview{
+    border: 1px solid;
+}
+img{
+    width: 150px;
+    height: 200px;
+}
+.Scoll{
+    width: 100%;
+    height: 140px;
+    overflow-y: scroll;
+}
